@@ -7,7 +7,7 @@
 
 ---
 
-![Hackatime Stats](https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass.svg) -->
+![Hackatime Stats](https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass.svg)  -->
 
 __
 <table align="center">
@@ -21,7 +21,7 @@ __
     </td>
     <td align="center">
       <a href="https://gitfut.com/Aditya0058">
-        <img src="https://gitfut.com/Aditya0058.png" alt="GitFut Card" width="250"/>
+        <img src="https://gitfut.com/Aditya0058.png" alt="GitFut Card" width="200"/>
       </a>
     </td>
   </tr>
