@@ -10,7 +10,7 @@
 ![Hackatime Stats](https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass.svg) -->
 
 __
-<table>
+<table align="center">
   <tr>
     <td align="center">
      <picture>
@@ -29,19 +29,3 @@ __
 
 ---
 
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass-light.svg">
-        <img src="https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass.svg" width="250" alt="Hackatime Stats"/>
-      </picture>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://gitfut.com/Aditya0058">
-        <img src="https://gitfut.com/Aditya0058.png" width="250" alt="GitFut Card"/>
-      </a>
-    </td>
-  </tr>
-</table>
