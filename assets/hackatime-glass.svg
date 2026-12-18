@@ -40,7 +40,7 @@
               font-size="17"
               font-weight="bold"
               fill="#e8ecf8">
-          231h 29m 57s
+          233h 17m 7s
         </text>
 
         <text x="36" y="77"
@@ -86,12 +86,12 @@
           TOP PROJECT
         </text>
 
-        <a href="https://github.com/Aditya0058/Candela-Agent">
+        <a href="https://github.com/Aditya0058/NotionTUI">
           <text x="584" y="57"
                 font-size="15"
                 font-weight="bold"
                 fill="#e8ecf8">
-            Candela-Agent
+            NotionTUI
           </text>
         </a>
 
