@@ -19,11 +19,11 @@ __
        <img alt="Hackatime Stats" src="https://raw.githubusercontent.com/Aditya0058/Aditya0058/main/assets/hackatime-glass.svg">
      </picture>
     </td>
-    <td align="center">
+    <!-- <td align="center">
       <a href="https://gitfut.com/Aditya0058">
         <img src="https://gitfut.com/Aditya0058.png" alt="GitFut Card" width="200"/>
       </a>
-    </td>
+    </td> -->
   </tr>
 </table>
 
